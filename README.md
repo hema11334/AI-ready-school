@@ -1,6 +1,3 @@
-<<<<<<< HEAD
-# Ai-ready-school
-=======
 # AI Ready School - Design Assessment
 
 Homepage redesign and frontend build for `www.aireadyschool.com`.
@@ -100,7 +97,6 @@ Key visual choices:
 ## Run Locally
 
 ```bash
-cd my-app
 npm run dev
 ```
 
@@ -108,7 +104,7 @@ npm run dev
 
 A Figma-ready handoff guide is included in:
 
-- [FIGMA_GUIDE.md](/Users/G%20Hemasree/Desktop/Rise.Ux/FIGMA_GUIDE.md)
+- `../FIGMA_GUIDE.md`
 
 It includes:
 
@@ -130,4 +126,3 @@ It includes:
 - add a clearer ROI/value section for principals and school leaders
 - strengthen accessibility, especially focus states and contrast review
 - refine the testimonial system into a more dynamic trust section
->>>>>>> c08ce2f (Initial commit for AI Ready School assessment)
